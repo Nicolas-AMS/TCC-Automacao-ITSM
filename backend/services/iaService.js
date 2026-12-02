@@ -4,21 +4,22 @@ const baseConhecimento = require('../../ia/base_conhecimento.json');
 
 // Responsavel por toda a comunicacao com a API de IA externa
 module.exports = {
-  async conversar({ titulo, descricao, historico }) {
+  async conversar({ titulo, descricao, historico, dadosTecnicos, analiseHardware }) {
+    const historicoSeguro = Array.isArray(historico) ? historico : [];
     // Exemplo de integracao generica - troque pela API de IA que for usar
     // (Anthropic, OpenAI, etc). Aqui fica isolado do resto do sistema.
     if (!process.env.IA_API_KEY) {
       // Modo simulado, util para desenvolver o resto do sistema sem gastar API
-      return simularResposta(historico);
+      return simularResposta(historicoSeguro);
     }
 
     const mensagens = [
       {
         role: 'system',
-        content: `${prompt.SYSTEM_PROMPT}\n\nBase de conhecimento de referência (problemas, sintomas, causas e procedimentos):\n${JSON.stringify(baseConhecimento)}\n\nUse a base como apoio, não como diagnóstico definitivo. Considere os dados informados pelo usuário e pela coleta técnica, faça perguntas quando necessário e recomende somente procedimentos seguros e compatíveis com as políticas da organização.`,
+        content: `${prompt.SYSTEM_PROMPT}\n\nBase de conhecimento de referência (problemas, sintomas, causas e procedimentos):\n${JSON.stringify(baseConhecimento)}\n\nDados técnicos coletados pelo agente (triagem, não diagnóstico definitivo):\n${JSON.stringify(dadosTecnicos || null)}\n\nAnálise inicial dos dados técnicos:\n${JSON.stringify(analiseHardware || null)}\n\nUse a base como apoio, não como diagnóstico definitivo. Considere os dados informados pelo usuário e pela coleta técnica, faça perguntas quando necessário e recomende somente procedimentos seguros e compatíveis com as políticas da organização.`,
       },
       { role: 'user', content: `Titulo: ${titulo}\nDescricao: ${descricao}` },
-      ...historico.map(h => ({
+      ...historicoSeguro.map(h => ({
         role: h.autor === 'ia' ? 'assistant' : 'user',
         content: h.texto,
       })),
@@ -61,5 +62,7 @@ function interpretarResposta(dataApi) {
     finalizado: !!dataApi.finalizado,
     categoria: dataApi.categoria,
     prioridade: dataApi.prioridade,
+    possiveisCausas: Array.isArray(dataApi.possiveisCausas) ? dataApi.possiveisCausas : [],
+    possiveisSolucoes: Array.isArray(dataApi.possiveisSolucoes) ? dataApi.possiveisSolucoes : [],
   };
 }
