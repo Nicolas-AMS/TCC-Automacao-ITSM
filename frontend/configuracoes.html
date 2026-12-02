@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="assets/logo-itsm.svg">
+  <title>Configurações da conta - ITSM</title>
+  <script src="js/auth.js?v=20261022-idioma-tema"></script>
+  <link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css?v=20261022-sidebar-tema">
+  <link rel="stylesheet" href="css/configuracoes.css">
+  <link rel="stylesheet" href="css/dark-theme.css?v=20261101-analise-hardware">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+  <nav class="navbar navbar-expand-lg site-navbar">
+    <div class="container-fluid">
+      <a class="navbar-brand site-brand" href="index.html" aria-label="ITSM Service Desk - Início">
+        <img src="assets/logo-itsm.svg" alt="">
+        <span>ITSM Service Desk</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-navigation" aria-controls="main-navigation" aria-expanded="false" aria-label="Abrir ou fechar navegação">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="main-navigation">
+        <ul class="navbar-nav site-nav-links me-auto">
+          <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="chamados.html">Meus chamados</a></li>
+        </ul>
+        <div class="site-nav-actions">
+          <a class="site-sign-in" href="index.html">Página inicial</a>
+          <a class="site-cta" href="fale-conosco.html">Fale conosco</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <main id="main-content" class="workspace-main" tabindex="-1">
+    <nav class="settings-breadcrumb" aria-label="Navegação estrutural">
+      <a href="dashboard.html">Dashboard</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Configurações</span>
+    </nav>
+    <section class="workspace-heading">
+      <div>
+        <span class="section-kicker">SUA CONTA</span>
+        <h1>Configurações</h1>
+        <p>Gerencie os dados pessoais associados à sua conta.</p>
+      </div>
+    </section>
+    <section class="account-settings-panel" aria-labelledby="profile-settings-title">
+      <div class="account-settings-heading">
+        <h2 id="profile-settings-title">Perfil e dados pessoais</h2>
+        <p>Esses dados ajudam a identificar você nos atendimentos.</p>
+      </div>
+      <form id="form-perfil" class="account-settings-form" aria-busy="true">
+        <div class="account-settings-field">
+          <label for="nome">Nome completo</label>
+          <input id="nome" name="nome" type="text" autocomplete="name" maxlength="150" required disabled>
+        </div>
+        <div class="account-settings-field">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="150" required disabled>
+        </div>
+        <p id="mensagem-perfil" class="account-settings-message" role="status" aria-live="polite">Carregando seus dados...</p>
+        <div class="account-settings-actions">
+          <button id="descartar-perfil" class="account-settings-discard" type="reset" hidden>Descartar alterações</button>
+          <button id="salvar-perfil" class="home-button home-button-primary" type="submit" disabled>Salvar alterações</button>
+        </div>
+      </form>
+    </section>
+    <section class="account-settings-panel agent-settings-panel" aria-labelledby="agent-settings-title">
+      <div class="account-settings-heading">
+        <h2 id="agent-settings-title">Análise automática do computador</h2>
+        <p>Instale o cliente Windows para coletar CPU, memória, disco, rede, sistema operacional e processos automaticamente. Após a instalação, gere um código nesta página e informe-o no aplicativo.</p>
+        <p>O cliente pode permanecer em segundo plano e enviará a coleta sempre que houver um chamado associado à sua conta.</p>
+      </div>
+      <ul id="agentes-vinculados" class="agent-device-list" aria-live="polite">
+        <li>Carregando dispositivos vinculados...</li>
+      </ul>
+      <div class="account-settings-actions">
+        <a id="baixar-agente" class="home-button home-button-primary" href="downloads/ITSM-Agent-Setup.exe" download hidden>Baixar instalador para Windows</a>
+        <button id="gerar-codigo-agente" class="account-settings-discard" type="button">Gerar código de vinculação</button>
+      </div>
+      <p id="mensagem-agente" class="account-settings-message" role="status" aria-live="polite"></p>
+      <div id="instrucao-vinculo-agente" class="agent-pairing-instructions" hidden>
+        <p>Abra o aplicativo <strong>ITSM Agent</strong>, cole o código abaixo e confirme o servidor exibido pelo instalador:</p>
+        <pre><code id="comando-vinculo-agente"></code></pre>
+        <p><strong>Código para teste manual:</strong> também pode ser usado por desenvolvedores no PowerShell. O cliente desktop não exige terminal após a instalação.</p>
+      </div>
+    </section>
+    <section class="account-settings-panel security-settings-panel" aria-labelledby="security-settings-title">
+      <div class="account-settings-heading">
+        <h2 id="security-settings-title">Segurança</h2>
+        <p>Altere sua senha periodicamente e não a compartilhe com outras pessoas.</p>
+      </div>
+      <form id="form-senha" class="account-settings-form">
+        <div class="account-settings-field">
+          <label for="senha-atual">Senha atual</label>
+          <input id="senha-atual" name="senhaAtual" type="password" autocomplete="current-password" required>
+        </div>
+        <div class="account-settings-field">
+          <label for="nova-senha">Nova senha</label>
+          <input id="nova-senha" name="novaSenha" type="password" autocomplete="new-password" minlength="8" required>
+          <small class="account-settings-hint">Use de 8 a 72 bytes. Uma frase longa é mais difícil de adivinhar.</small>
+        </div>
+        <div class="account-settings-field">
+          <label for="confirmar-senha">Confirmar nova senha</label>
+          <input id="confirmar-senha" name="confirmarSenha" type="password" autocomplete="new-password" minlength="8" required>
+        </div>
+        <p id="mensagem-senha" class="account-settings-message" role="status" aria-live="polite"></p>
+        <div class="account-settings-actions">
+          <button id="salvar-senha" class="home-button home-button-primary" type="submit">Alterar senha</button>
+        </div>
+      </form>
+    </section>
+    <section class="account-settings-panel legal-settings-panel" aria-labelledby="legal-settings-title">
+      <div class="account-settings-heading">
+        <h2 id="legal-settings-title">Legal</h2>
+        <p>Consulte os documentos relacionados ao uso deste serviço.</p>
+      </div>
+      <ul class="legal-settings-links">
+        <li><a href="termos-uso.html">Termos de Uso <span aria-hidden="true">→</span></a></li>
+        <li><a href="politica-privacidade.html">Política de Privacidade <span aria-hidden="true">→</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <script src="js/api.js?v=20261019-same-origin"></script>
+  <script src="js/configuracoes.js"></script>
+  <script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

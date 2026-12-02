@@ -17,6 +17,7 @@ if (exigirLogin()) {
       titulo: relato.titulo,
       descricao: relato.descricao,
       historico,
+      chamadoId: relato.chamadoId,
     });
     historico.push({ autor: 'ia', texto: resposta.mensagem });
     adicionarMensagem('ia', resposta.mensagem);
@@ -39,6 +40,7 @@ if (exigirLogin()) {
       titulo: relato.titulo,
       descricao: relato.descricao,
       historico,
+      chamadoId: relato.chamadoId,
     });
     historico.push({ autor: 'ia', texto: resposta.mensagem });
     adicionarMensagem('ia', resposta.mensagem);

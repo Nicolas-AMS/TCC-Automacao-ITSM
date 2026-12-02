@@ -46,7 +46,7 @@
 }
 
 .contact-form label span {
-  color: var(--color-primary-hover);
+  color: var(--color-primary-text-hover);
 }
 
 .contact-form input,
@@ -88,7 +88,7 @@
   padding: 0 22px;
   align-items: center;
   gap: 12px;
-  color: var(--color-background);
+  color: var(--color-ink);
   background: var(--color-primary);
   border: 0;
   border-radius: 999px;
@@ -120,8 +120,8 @@
   font-weight: 650;
 }
 
-.contact-status[data-type="success"] { color: var(--color-primary); }
-.contact-status[data-type="error"] { color: var(--color-primary-hover); }
+.contact-status[data-type="success"] { color: var(--color-success-text); }
+.contact-status[data-type="error"] { color: var(--color-primary-text-hover); }
 
 .contact-resources {
   padding: 12px 0;

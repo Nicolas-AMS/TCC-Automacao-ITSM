@@ -5,16 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/png" href="assets/logo-itsm.svg">
   <title>Login - ITSM</title>
-  <script src="js/auth.js?v=20261008-nav-pattern"></script>
+  <script src="js/auth.js?v=20261022-idioma-tema"></script>
   <link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/style.css?v=20261008-nav-pattern">
+  <link rel="stylesheet" href="css/style.css?v=20261022-sidebar-tema">
   <link rel="stylesheet" href="css/login.css">
+  <link rel="stylesheet" href="css/dark-theme.css?v=20261101-analise-hardware">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
   <nav class="navbar site-navbar auth-navbar">
     <div class="container-fluid"><a class="navbar-brand site-brand" href="index.html"><img src="assets/logo-itsm.svg" alt=""><span>ITSM Service Desk</span></a></div>
   </nav>
-  <main class="auth-main">
+  <main id="main-content" class="auth-main" tabindex="-1">
     <form id="form-login" class="card auth-card">
       <span class="section-kicker">BEM-VINDO DE VOLTA</span>
       <h1>Entre na sua conta.</h1>
@@ -28,10 +30,10 @@
       </div>
       <button type="submit" class="home-button home-button-primary">Entrar</button>
       <p class="auth-switch">Ainda não tem cadastro? <a href="cadastro.html">Criar conta</a></p>
-      <p id="erro-login" class="erro"></p>
+      <p id="erro-login" class="erro" role="alert" aria-live="assertive" aria-atomic="true"></p>
     </form>
   </main>
-  <script src="js/api.js"></script>
+  <script src="js/api.js?v=20261019-same-origin"></script>
   <script src="js/login.js"></script>
   <script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 </body>

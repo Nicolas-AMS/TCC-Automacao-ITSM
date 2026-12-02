@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Protótipo demonstrativo da central de atendimento ITSM.">
+  <link rel="icon" type="image/png" href="assets/logo-itsm.svg">
+  <title>Central de atendimento - ITSM</title>
+  <script src="js/auth.js?v=20261022-idioma-tema"></script>
+  <link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css?v=20261022-sidebar-tema">
+  <link rel="stylesheet" href="css/central.css">
+  <link rel="stylesheet" href="css/dark-theme.css?v=20261101-analise-hardware">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
+  <nav class="navbar navbar-expand-lg site-navbar">
+    <div class="container-fluid">
+      <a class="navbar-brand site-brand" href="index.html" aria-label="ITSM Service Desk - Início">
+        <img src="assets/logo-itsm.svg" alt="">
+        <span>ITSM Service Desk</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-navigation" aria-controls="main-navigation" aria-expanded="false" aria-label="Abrir ou fechar navegação">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="main-navigation">
+        <ul class="navbar-nav site-nav-links me-auto">
+          <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+          <li class="nav-item"><a class="nav-link" href="chamados.html">Meus chamados</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="central.html">Central de atendimento</a></li>
+        </ul>
+        <div class="site-nav-actions">
+          <a class="site-sign-in" href="index.html">Página inicial</a>
+          <a class="site-cta" href="fale-conosco.html">Fale conosco</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content" class="workspace-main service-desk-main" tabindex="-1">
+    <section class="demo-notice" role="note" aria-label="Limites do protótipo">
+      <span class="demo-notice-icon" aria-hidden="true">i</span>
+      <p><strong>Protótipo demonstrativo.</strong> Os registros, notificações, SLAs, integrações e métricas desta página são simulados, não são enviados nem salvos e desaparecem ao atualizar a página.</p>
+    </section>
+
+    <section class="workspace-heading service-desk-heading">
+      <div>
+        <span class="section-kicker">VISÃO OPERACIONAL</span>
+        <h1>Central de atendimento</h1>
+        <p>Uma demonstração dos principais fluxos de um Service Desk, com integrações reais previstas para uma etapa futura.</p>
+      </div>
+      <a class="home-button home-button-primary" href="#abrir-solicitacao">＋ Registrar solicitação</a>
+    </section>
+
+    <section class="demo-metrics" aria-label="Indicadores demonstrativos">
+      <article class="demo-metric"><span>Fila de demonstração</span><strong id="metric-open">—</strong><small>solicitações não concluídas</small></article>
+      <article class="demo-metric"><span>Dentro do SLA ilustrativo</span><strong>92%</strong><small>valor de exemplo, sem cálculo real</small></article>
+      <article class="demo-metric"><span>Tempo médio de exemplo</span><strong>4h 20m</strong><small>não calculado a partir de chamados reais</small></article>
+      <article class="demo-metric"><span>Satisfação de exemplo</span><strong>4,7/5</strong><small>sem pesquisa de satisfação ativa</small></article>
+    </section>
+
+    <section class="desk-section" id="abrir-solicitacao" aria-labelledby="intake-title">
+      <div class="desk-section-heading">
+        <div><span class="section-kicker">01 · RECEBIMENTO E TRIAGEM</span><h2 id="intake-title">Registrar uma solicitação</h2><p>Experimente como canal, impacto e urgência orientam a classificação.</p></div>
+        <span class="demo-tag">Simulado</span>
+      </div>
+      <div class="desk-two-column">
+        <form id="intake-form" class="desk-card desk-form">
+          <div class="desk-field">
+            <label for="request-title">Título</label>
+            <input id="request-title" name="title" maxlength="120" placeholder="Ex.: Não consigo acessar o sistema" required>
+          </div>
+          <div class="desk-field">
+            <label for="request-description">Descrição</label>
+            <textarea id="request-description" name="description" rows="3" maxlength="600" placeholder="Informe o que aconteceu e quando começou." required></textarea>
+          </div>
+          <div class="desk-field-grid">
+            <div class="desk-field">
+              <label for="request-channel">Canal de origem</label>
+              <select id="request-channel" name="channel">
+                <option value="Portal">Portal</option>
+                <option value="E-mail (simulado)">E-mail (simulado)</option>
+                <option value="Chat (simulado)">Chat (simulado)</option>
+                <option value="Telefone (simulado)">Telefone (simulado)</option>
+              </select>
+            </div>
+            <div class="desk-field">
+              <label for="request-category">Serviço / categoria</label>
+              <select id="request-category" name="category">
+                <option value="Acesso e contas">Acesso e contas</option>
+                <option value="Computadores e hardware">Computadores e hardware</option>
+                <option value="Rede e conectividade">Rede e conectividade</option>
+                <option value="Sistemas e aplicativos">Sistemas e aplicativos</option>
+                <option value="Solicitação de serviço">Solicitação de serviço</option>
+              </select>
+            </div>
+            <div class="desk-field">
+              <label for="request-impact">Impacto</label>
+              <select id="request-impact" name="impact">
+                <option value="baixo">Baixo — uma pessoa</option>
+                <option value="medio" selected>Médio — uma equipe</option>
+                <option value="alto">Alto — várias equipes</option>
+              </select>
+            </div>
+            <div class="desk-field">
+              <label for="request-urgency">Urgência</label>
+              <select id="request-urgency" name="urgency">
+                <option value="baixo">Baixa — há alternativa</option>
+                <option value="medio" selected>Média — impacto no trabalho</option>
+                <option value="alto">Alta — serviço parado</option>
+              </select>
+            </div>
+          </div>
+          <div class="triage-preview" aria-live="polite">
+            <span>Classificação demonstrativa</span>
+            <strong id="triage-priority">Prioridade média</strong>
+            <small id="triage-team">Fila sugerida: Service Desk Nível 1</small>
+          </div>
+          <button class="home-button home-button-primary" type="submit">Adicionar à fila de exemplo</button>
+        </form>
+        <aside class="desk-card channel-card">
+          <span class="desk-card-icon" aria-hidden="true">↗</span>
+          <h3>Atendimento multicanal</h3>
+          <p>Portal é o único canal conectado neste protótipo. E-mail, chat e telefone aparecem apenas para demonstrar como a origem poderia ser registrada.</p>
+          <ul class="channel-status-list">
+            <li><span>Portal web</span><b class="status-ready">Demonstração disponível</b></li>
+            <li><span>E-mail</span><b>Integração futura</b></li>
+            <li><span>Chat e telefone</span><b>Integração futura</b></li>
+          </ul>
+        </aside>
+      </div>
+      <p id="intake-feedback" class="demo-feedback" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="desk-section" aria-labelledby="queue-title">
+      <div class="desk-section-heading">
+        <div><span class="section-kicker">02 · GESTÃO DE TICKETS</span><h2 id="queue-title">Fila e histórico</h2><p>Avance o status dos exemplos e consulte o histórico ilustrativo.</p></div>
+        <a class="desk-text-link" href="chamados.html">Meus chamados reais <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="desk-card queue-card">
+        <div class="table-responsive">
+          <table class="demo-ticket-table">
+            <thead><tr><th scope="col">Chamado</th><th scope="col">Categoria</th><th scope="col">Prioridade</th><th scope="col">Responsável</th><th scope="col">Status</th><th scope="col">Ações</th></tr></thead>
+            <tbody id="ticket-queue"></tbody>
+          </table>
+        </div>
+      </div>
+      <p class="section-footnote">A fila acima é independente dos chamados da sua conta; alterações não são persistidas nem notificadas.</p>
+    </section>
+
+    <section class="desk-section" aria-labelledby="support-title">
+      <div class="desk-section-heading">
+        <div><span class="section-kicker">03 · SUPORTE E CONHECIMENTO</span><h2 id="support-title">Orientações para problemas comuns</h2><p>Pesquise artigos demonstrativos e consulte passos seguros de primeiro atendimento.</p></div>
+        <span class="demo-tag">Conteúdo de exemplo</span>
+      </div>
+      <div class="desk-field knowledge-search">
+        <label for="knowledge-query">Buscar na base de conhecimento</label>
+        <input id="knowledge-query" type="search" placeholder="Ex.: internet, lentidão, senha" aria-describedby="knowledge-help">
+        <small id="knowledge-help">A busca considera os artigos ilustrativos carregados nesta página.</small>
+      </div>
+      <div id="knowledge-results" class="knowledge-grid" aria-live="polite"></div>
+      <p id="knowledge-feedback" class="demo-feedback" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="desk-section" aria-labelledby="automation-title">
+      <div class="desk-section-heading">
+        <div><span class="section-kicker">04 · AUTOMAÇÃO E INTEGRAÇÕES</span><h2 id="automation-title">Regras demonstrativas</h2><p>Visualize uma triagem automática sem executar ações em sistemas externos.</p></div>
+        <span class="demo-tag">Sem APIs externas</span>
+      </div>
+      <div class="automation-layout">
+        <div class="desk-card rule-list">
+          <label class="rule-item"><input type="checkbox" checked><span><strong>Classificar por categoria</strong><small>Sugerir uma fila conforme o serviço informado.</small></span></label>
+          <label class="rule-item"><input type="checkbox" checked><span><strong>Sinalizar alta urgência</strong><small>Destacar solicitações com impacto e urgência altos.</small></span></label>
+          <label class="rule-item"><input type="checkbox" checked><span><strong>Orientar escalonamento</strong><small>Indicar apoio especializado quando necessário.</small></span></label>
+          <button id="run-automation" class="home-button home-button-secondary" type="button">Simular regras</button>
+        </div>
+        <aside class="desk-card integration-status">
+          <span class="integration-indicator" aria-hidden="true"></span>
+          <h3>Conectores externos</h3>
+          <p>Integrações com plataforma ITSM, e-mail, ERP e CRM ainda não estão configuradas.</p>
+          <ul><li>ITSM externo: aguardando API</li><li>E-mail e chat: aguardando API</li><li>ERP / CRM: não configurados</li></ul>
+          <p id="automation-feedback" class="inline-feedback" role="status" aria-live="polite">Nenhuma ação externa será executada.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="desk-section" aria-labelledby="metrics-title">
+      <div class="desk-section-heading">
+        <div><span class="section-kicker">05 · MONITORAMENTO E MÉTRICAS</span><h2 id="metrics-title">Indicadores de exemplo</h2><p>Uma visão de como SLA, tempo de resolução e satisfação podem ser apresentados.</p></div>
+        <span class="demo-tag">Valores não operacionais</span>
+      </div>
+      <div class="desk-card sla-card">
+        <div class="sla-heading"><div><h3>Metas de atendimento (exemplo)</h3><p>Os prazos são referências fictícias e não iniciam cronômetros.</p></div><span>Rascunho</span></div>
+        <div class="table-responsive">
+          <table class="sla-table">
+            <thead><tr><th scope="col">Prioridade</th><th scope="col">Primeira resposta</th><th scope="col">Resolução</th><th scope="col">Estado</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Crítica</th><td>15 min</td><td>4 h</td><td>Exemplo</td></tr>
+              <tr><th scope="row">Alta</th><td>1 h</td><td>8 h</td><td>Exemplo</td></tr>
+              <tr><th scope="row">Média</th><td>4 h</td><td>2 dias úteis</td><td>Exemplo</td></tr>
+              <tr><th scope="row">Baixa</th><td>1 dia útil</td><td>5 dias úteis</td><td>Exemplo</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figure class="trend-example" aria-labelledby="trend-title">
+          <figcaption id="trend-title"><strong>Volume semanal (exemplo)</strong><span>Dados fictícios, sem histórico real</span></figcaption>
+          <div class="trend-bars" role="img" aria-label="Gráfico ilustrativo: semana 1, 8 chamados; semana 2, 12; semana 3, 9; semana 4, 15.">
+            <div><span class="trend-bar" style="--trend-height: 42%"></span><small>Sem. 1</small></div>
+            <div><span class="trend-bar" style="--trend-height: 64%"></span><small>Sem. 2</small></div>
+            <div><span class="trend-bar" style="--trend-height: 48%"></span><small>Sem. 3</small></div>
+            <div><span class="trend-bar" style="--trend-height: 80%"></span><small>Sem. 4</small></div>
+          </div>
+        </figure>
+        <div class="sample-metric-note"><strong>92%</strong><span>cumprimento de SLA ilustrativo · <strong>4h 20m</strong> tempo médio ilustrativo · <strong>4,7/5</strong> satisfação ilustrativa</span></div>
+      </div>
+    </section>
+
+    <section class="desk-section" aria-labelledby="catalog-title">
+      <div class="desk-section-heading">
+        <div><span class="section-kicker">06 · CATÁLOGO E GESTÃO DE MUDANÇAS</span><h2 id="catalog-title">Serviços e mudanças</h2><p>Explore um catálogo de exemplo e registre uma mudança apenas para esta demonstração.</p></div>
+        <span class="demo-tag">Fluxo ITIL ilustrativo</span>
+      </div>
+      <div id="service-catalog" class="service-catalog">
+        <article class="desk-card catalog-item"><span class="catalog-category">ACESSO</span><h3>Acesso a sistema ou conta</h3><p>Solicitação ou recuperação de acesso a serviços corporativos.</p><button type="button" data-category="Acesso e contas">Usar serviço</button></article>
+        <article class="desk-card catalog-item"><span class="catalog-category">HARDWARE</span><h3>Equipamento e periféricos</h3><p>Orientação sobre computador, monitor ou acessório.</p><button type="button" data-category="Computadores e hardware">Usar serviço</button></article>
+        <article class="desk-card catalog-item"><span class="catalog-category">REDE</span><h3>Conectividade</h3><p>Ajuda com rede, Wi-Fi ou conexão corporativa.</p><button type="button" data-category="Rede e conectividade">Usar serviço</button></article>
+      </div>
+      <div class="change-layout">
+        <form id="change-form" class="desk-card desk-form">
+          <h3>Solicitação de mudança (exemplo)</h3>
+          <p>Registre uma mudança fictícia para visualizar um fluxo de revisão.</p>
+          <div class="desk-field"><label for="change-title">Resumo da mudança</label><input id="change-title" maxlength="100" required placeholder="Ex.: Atualização programada de sistema"></div>
+          <div class="desk-field"><label for="change-risk">Impacto previsto</label><select id="change-risk"><option>Baixo</option><option>Médio</option><option>Alto</option></select></div>
+          <button class="home-button home-button-secondary" type="submit">Registrar exemplo de mudança</button>
+          <p id="change-feedback" class="inline-feedback" role="status" aria-live="polite"></p>
+        </form>
+        <div class="desk-card change-workflow">
+          <h3>Etapas de controle</h3>
+          <ol><li><span>1</span> Registrar solicitação</li><li><span>2</span> Avaliar risco e impacto</li><li><span>3</span> Aprovar e programar</li><li><span>4</span> Executar e revisar</li></ol>
+          <p>As etapas são apenas uma referência: aprovação e execução ainda não estão conectadas a um processo real.</p>
+        </div>
+      </div>
+      <div id="change-list" class="change-list" aria-live="polite"></div>
+    </section>
+
+    <section class="demo-next-steps" aria-labelledby="next-steps-title">
+      <div><span class="section-kicker">PRÓXIMA ETAPA</span><h2 id="next-steps-title">Conectar os fluxos a serviços reais</h2><p>Este protótipo organiza a experiência. Persistência, notificações, integrações, SLA e relatórios reais dependem de APIs e regras do ambiente de destino.</p></div>
+      <a class="home-button home-button-primary" href="chamados.html">Ver chamados da conta</a>
+    </section>
+    <p id="demo-announcements" class="visually-hidden" role="status" aria-live="polite"></p>
+  </main>
+    <script src="js/api.js?v=20261019-same-origin"></script>
+    <script src="js/triagem-demo.js?v=20261020-central-prototipo"></script>
+  <script src="js/central.js?v=20261020-central-prototipo"></script>
+  <script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

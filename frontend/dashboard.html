@@ -5,12 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/png" href="assets/logo-itsm.svg">
   <title>Dashboard - ITSM</title>
-  <script src="js/auth.js?v=20261008-nav-pattern"></script>
+  <script src="js/auth.js?v=20261022-idioma-tema"></script>
   <link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/style.css?v=20261008-nav-pattern">
+  <link rel="stylesheet" href="css/style.css?v=20261022-sidebar-tema">
   <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/dark-theme.css?v=20261101-analise-hardware">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
   <nav class="navbar navbar-expand-lg site-navbar">
     <div class="container-fluid">
       <a class="navbar-brand site-brand" href="index.html" aria-label="ITSM Service Desk - Início">
@@ -24,7 +26,6 @@
         <ul class="navbar-nav site-nav-links me-auto">
           <li class="nav-item"><a class="nav-link active" aria-current="page" href="dashboard.html">Dashboard</a></li>
           <li class="nav-item"><a class="nav-link" href="chamados.html">Meus chamados</a></li>
-          <li class="nav-item"><a class="nav-link" href="diagnostico.html">Diagnóstico</a></li>
         </ul>
         <div class="site-nav-actions">
           <a class="site-sign-in" href="index.html">Página inicial</a>
@@ -33,7 +34,7 @@
       </div>
     </div>
   </nav>
-  <main class="workspace-main">
+  <main id="main-content" class="workspace-main" tabindex="-1">
     <section class="workspace-heading">
       <div>
         <span class="section-kicker">VISÃO GERAL</span>
@@ -42,7 +43,9 @@
       </div>
       <a class="home-button home-button-primary" href="chamado.html">＋ Novo chamado</a>
     </section>
-    <section class="cards-resumo" id="resumo" aria-label="Resumo dos chamados"></section>
+    <section class="cards-resumo" id="resumo" aria-label="Resumo dos chamados" aria-live="polite" aria-busy="true">
+      <p class="dashboard-loading" role="status">Carregando seus chamados...</p>
+    </section>
     <section class="workspace-shortcuts" aria-label="Ações rápidas">
       <a href="chamados.html"><span class="shortcut-icon">↗</span><span><strong>Acompanhar chamados</strong><small>Consulte status e atualizações</small></span><span class="shortcut-arrow">→</span></a>
       <a href="diagnostico.html"><span class="shortcut-icon shortcut-icon-orange">✦</span><span><strong>Diagnóstico inteligente</strong><small>Organize as informações do problema</small></span><span class="shortcut-arrow">→</span></a>
@@ -52,7 +55,7 @@
       <a class="home-button home-button-secondary" href="chamado.html">Abrir um chamado <span aria-hidden="true">→</span></a>
     </section>
   </main>
-  <script src="js/api.js"></script>
+  <script src="js/api.js?v=20261019-same-origin"></script>
   <script src="js/dashboard.js"></script>
   <script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 </body>

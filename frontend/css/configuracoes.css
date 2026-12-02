@@ -1,0 +1,220 @@
+.settings-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+  color: #766a78;
+  font-size: 0.82rem;
+}
+
+.settings-breadcrumb a {
+  color: var(--color-plum);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.settings-breadcrumb a:hover,
+.settings-breadcrumb a:focus-visible {
+  color: var(--color-primary-text-hover);
+  text-decoration: underline;
+}
+
+.settings-breadcrumb [aria-current="page"] {
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+.account-settings-panel {
+  max-width: 680px;
+  padding: 30px;
+  border: 1px solid rgba(52, 26, 54, 0.1);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 12px 34px rgba(52, 26, 54, 0.05);
+}
+
+.account-settings-heading h2 {
+  margin: 0;
+  color: var(--color-ink);
+  font-size: 1.1rem;
+  font-weight: 750;
+}
+
+.account-settings-heading p {
+  margin: 6px 0 24px;
+  color: #766a78;
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+
+.account-settings-form {
+  display: grid;
+  gap: 18px;
+}
+
+.account-settings-field {
+  display: grid;
+  gap: 8px;
+}
+
+.account-settings-form label {
+  color: var(--color-ink);
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.account-settings-form input {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid rgba(52, 26, 54, 0.2);
+  border-radius: 8px;
+  color: var(--color-ink);
+  font: inherit;
+}
+
+.account-settings-form input:focus {
+  border-color: var(--color-primary-hover);
+  outline: 3px solid rgba(255, 148, 74, 0.2);
+}
+
+.account-settings-form input:disabled {
+  color: #625765;
+  background: #f7f5f7;
+  cursor: wait;
+}
+
+.account-settings-hint {
+  color: #766a78;
+  font-size: 0.78rem;
+}
+
+.account-settings-message {
+  min-height: 1.4em;
+  margin: -4px 0 -10px;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.account-settings-message[data-state="success"] { color: #24734d; }
+.account-settings-message[data-state="error"] { color: #a32636; }
+
+.account-settings-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding-top: 4px;
+  border-top: 1px solid rgba(52, 26, 54, 0.1);
+}
+
+.account-settings-actions .home-button {
+  margin: 14px 0 0;
+  border: 0;
+}
+
+.account-settings-actions .home-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.account-settings-discard {
+  margin-top: 14px;
+  padding: 10px 4px;
+  border: 0;
+  color: var(--color-plum);
+  background: transparent;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.account-settings-discard:hover,
+.account-settings-discard:focus-visible {
+  color: var(--color-primary-text-hover);
+  text-decoration: underline;
+}
+
+.account-settings-discard[hidden] {
+  display: none;
+}
+
+.security-settings-panel,
+.legal-settings-panel {
+  margin-top: 24px;
+}
+
+.agent-settings-panel {
+  margin-top: 24px;
+}
+
+.agent-device-list {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 18px;
+  padding-left: 20px;
+  color: var(--color-ink);
+  font-size: 0.84rem;
+}
+
+.agent-pairing-instructions {
+  margin-top: 18px;
+  color: var(--color-ink);
+  font-size: 0.84rem;
+  line-height: 1.6;
+}
+
+.agent-pairing-instructions pre {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  padding: 14px;
+  border: 1px solid rgba(52, 26, 54, 0.12);
+  border-radius: 8px;
+  background: #f7f5f7;
+}
+
+.agent-pairing-instructions code {
+  color: inherit;
+}
+
+.legal-settings-links {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.legal-settings-links li + li {
+  border-top: 1px solid rgba(52, 26, 54, 0.1);
+}
+
+.legal-settings-links a {
+  display: flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  color: var(--color-plum);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.legal-settings-links a:hover,
+.legal-settings-links a:focus-visible {
+  color: var(--color-primary-text-hover);
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .account-settings-panel { padding: 22px; }
+  .account-settings-actions {
+    align-items: stretch;
+    flex-direction: column-reverse;
+    gap: 4px;
+  }
+  .account-settings-actions .home-button { width: 100%; }
+  .account-settings-discard { align-self: center; }
+}

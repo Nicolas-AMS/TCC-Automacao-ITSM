@@ -26,7 +26,7 @@
 .signup-eyebrow {
   display: inline-block;
   margin-bottom: 20px;
-  color: var(--color-primary);
+  color: var(--color-accent);
   font-size: 0.76rem;
   font-weight: 800;
   letter-spacing: 0.15em;
@@ -70,7 +70,7 @@
   width: 34px;
   height: 34px;
   place-items: center;
-  color: var(--color-primary);
+  color: var(--color-accent);
   border: 1px solid rgba(254, 60, 83, 0.55);
   border-radius: 10px;
   font-size: 1.1rem;
@@ -100,14 +100,14 @@
 }
 
 .signup-help a {
-  color: var(--color-primary);
+  color: var(--color-accent);
   font-weight: 750;
   text-decoration: none;
 }
 
 .signup-help a:hover,
 .signup-help a:focus-visible {
-  color: var(--color-primary-hover);
+  color: var(--color-accent);
   text-decoration: underline;
 }
 
@@ -122,7 +122,7 @@
 
 .signup-card .section-kicker {
   margin-bottom: 9px;
-  color: var(--color-primary);
+  color: var(--color-primary-text-hover);
 }
 
 .signup-card h2 {
@@ -146,7 +146,7 @@
 }
 
 .signup-card label span {
-  color: var(--color-primary-hover);
+  color: var(--color-primary-text-hover);
 }
 
 .signup-card input {
@@ -174,14 +174,14 @@
 }
 
 .signup-card .toggle-password {
-  color: var(--color-primary);
+  color: var(--color-primary-text-hover);
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
 }
 
 .signup-card .toggle-password:hover {
-  color: var(--color-primary-hover);
+  color: var(--color-primary-text);
   background: rgba(254, 60, 83, 0.08);
 }
 
@@ -205,13 +205,13 @@
   border: 0;
   border-radius: 7px;
   background: var(--color-primary);
-  color: var(--color-background);
+  color: var(--color-ink);
 }
 
 .signup-card .home-button:hover,
 .signup-card .home-button:focus-visible {
   background: var(--color-primary-hover);
-  color: var(--color-background);
+  color: var(--color-ink);
 }
 
 .signup-card .auth-switch {
@@ -219,7 +219,7 @@
 }
 
 .signup-card .auth-switch a {
-  color: var(--color-primary);
+  color: var(--color-primary-text-hover);
 }
 
 .signup-message {
@@ -231,7 +231,7 @@
 }
 
 .signup-message[data-type="success"] {
-  color: var(--color-primary);
+  color: var(--color-success-text);
 }
 
 @media (min-width: 801px) {
@@ -259,7 +259,7 @@
   }
 
   .signup-benefits li > span:first-child {
-    color: var(--color-primary);
+    color: var(--color-primary-text-hover);
     background: rgba(254, 60, 83, 0.08);
     border-color: rgba(254, 60, 83, 0.22);
   }
@@ -272,9 +272,10 @@
     color: #625765;
   }
 
-  .signup-help a { color: var(--color-primary); }
+  .signup-eyebrow { color: var(--color-primary-text-hover); }
+  .signup-help a { color: var(--color-primary-text-hover); }
   .signup-help a:hover,
-  .signup-help a:focus-visible { color: var(--color-primary-hover); }
+  .signup-help a:focus-visible { color: var(--color-primary-text); }
 }
 
 @media (max-width: 800px) {

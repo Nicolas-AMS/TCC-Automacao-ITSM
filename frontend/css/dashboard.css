@@ -46,8 +46,21 @@
   color: #625765;
   font-size: 0.88rem;
 }
-.dashboard-load-error {
+.dashboard-loading {
   grid-column: 1 / -1;
+  margin: 0;
+  padding: 22px;
+  border: 1px solid rgba(52, 26, 54, 0.1);
+  border-radius: 12px;
+  color: #625765;
+  background: #fff;
+}
+.dashboard-load-error {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
   padding: 18px 20px;
   border: 1px solid rgba(254, 66, 46, 0.25);
   border-radius: 10px;
@@ -55,6 +68,19 @@
   background: #fff0ed;
   font-size: 0.88rem;
 }
+.dashboard-load-error p { margin: 0; }
+.dashboard-retry {
+  min-height: 40px;
+  padding: 8px 14px;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  color: inherit;
+  background: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.dashboard-retry:hover { text-decoration: underline; }
 .workspace-shortcuts {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -105,7 +131,7 @@
 }
 .shortcut-arrow {
   margin-left: auto;
-  color: var(--color-primary-hover);
+  color: var(--color-primary-text-hover);
   font-size: 1.15rem;
 }
 .dashboard-help {
@@ -147,4 +173,5 @@
   .workspace-heading { align-items: flex-start; flex-direction: column; }
   .cards-resumo, .workspace-shortcuts { grid-template-columns: 1fr; }
   .dashboard-help { align-items: flex-start; flex-direction: column; padding: 24px; }
+  .dashboard-load-error { align-items: flex-start; flex-direction: column; }
 }

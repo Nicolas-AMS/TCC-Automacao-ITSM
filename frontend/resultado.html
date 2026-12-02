@@ -5,11 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/png" href="assets/logo-itsm.svg">
   <title>Relatório - ITSM</title>
-  <script src="js/auth.js?v=20261008-nav-pattern"></script>
+  <script src="js/auth.js?v=20261022-idioma-tema"></script>
   <link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/style.css?v=20261008-nav-pattern">
+  <link rel="stylesheet" href="css/style.css?v=20261022-sidebar-tema">
+  <link rel="stylesheet" href="css/dark-theme.css?v=20261101-analise-hardware">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
   <nav class="navbar navbar-expand-lg site-navbar">
     <div class="container-fluid">
       <a class="navbar-brand site-brand" href="index.html" aria-label="ITSM Service Desk - Início"><img src="assets/logo-itsm.svg" alt=""><span>ITSM Service Desk</span></a>
@@ -18,21 +20,20 @@
         <ul class="navbar-nav site-nav-links me-auto">
           <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
           <li class="nav-item"><a class="nav-link" href="chamados.html">Meus chamados</a></li>
-          <li class="nav-item"><a class="nav-link" href="diagnostico.html">Diagnóstico</a></li>
         </ul>
         <div class="site-nav-actions"><a class="site-sign-in" href="index.html">Página inicial</a><a class="site-cta" href="fale-conosco.html">Fale conosco</a></div>
       </div>
     </div>
   </nav>
-  <main class="workspace-main">
+  <main id="main-content" class="workspace-main" tabindex="-1">
     <section class="workspace-heading"><div><span class="section-kicker">RESUMO DO ATENDIMENTO</span><h1>Seu diagnóstico está pronto.</h1><p>Confira as informações organizadas e confirme para registrar o chamado.</p></div></section>
     <section class="report-panel">
       <div class="report-panel-heading"><span class="report-check">✓</span><div><h2>Resumo do diagnóstico</h2><p>Revise os dados antes de continuar.</p></div></div>
       <div id="relatorio" class="card report-card"></div>
-      <button id="btn-abrir-ticket" class="home-button home-button-primary">Confirmar e abrir chamado <span aria-hidden="true">→</span></button>
+      <button id="btn-abrir-ticket" class="home-button home-button-primary">Ir para meus chamados <span aria-hidden="true">→</span></button>
     </section>
   </main>
-  <script src="js/api.js"></script>
+  <script src="js/api.js?v=20261019-same-origin"></script>
   <script>
     if (exigirLogin()) {
       const dados = JSON.parse(localStorage.getItem('ultimoDiagnostico') || '{}');
@@ -42,8 +43,6 @@
         <p><strong>Resumo:</strong> ${dados.resumo || '-'}</p>
       `;
       document.getElementById('btn-abrir-ticket').addEventListener('click', async () => {
-        await api.post('/chamados', dados);
-        alert('Chamado criado com sucesso!');
         window.location.href = 'chamados.html';
       });
     }

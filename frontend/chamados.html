@@ -5,12 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/png" href="assets/logo-itsm.svg">
   <title>Chamados - ITSM</title>
-  <script src="js/auth.js?v=20261008-nav-pattern"></script>
+  <script src="js/auth.js?v=20261022-idioma-tema"></script>
   <link rel="stylesheet" href="/vendor/bootstrap/css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/style.css?v=20261008-nav-pattern">
+  <link rel="stylesheet" href="css/style.css?v=20261022-sidebar-tema">
   <link rel="stylesheet" href="css/chamados.css">
+  <link rel="stylesheet" href="css/dark-theme.css?v=20261101-analise-hardware">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Pular para o conteúdo principal</a>
   <nav class="navbar navbar-expand-lg site-navbar">
     <div class="container-fluid">
       <a class="navbar-brand site-brand" href="index.html" aria-label="ITSM Service Desk - Início">
@@ -24,7 +26,6 @@
         <ul class="navbar-nav site-nav-links me-auto">
           <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
           <li class="nav-item"><a class="nav-link active" aria-current="page" href="chamados.html">Meus chamados</a></li>
-          <li class="nav-item"><a class="nav-link" href="diagnostico.html">Diagnóstico</a></li>
         </ul>
         <div class="site-nav-actions">
           <a class="site-sign-in" href="index.html">Página inicial</a>
@@ -33,7 +34,7 @@
       </div>
     </div>
   </nav>
-  <main class="workspace-main">
+  <main id="main-content" class="workspace-main" tabindex="-1">
     <section class="workspace-heading">
       <div>
         <span class="section-kicker">CENTRAL DE ATENDIMENTO</span>
@@ -50,14 +51,14 @@
       <div class="table-responsive">
         <table id="tabela-chamados">
           <thead>
-            <tr><th>#</th><th>Título</th><th>Status</th><th>Prioridade</th><th>Data</th></tr>
+            <tr><th>#</th><th>Título</th><th>Status</th><th>Prioridade</th><th>Data</th><th>Análise de hardware</th><th>Ações</th></tr>
           </thead>
           <tbody></tbody>
         </table>
       </div>
     </section>
   </main>
-  <script src="js/api.js"></script>
+  <script src="js/api.js?v=20261019-same-origin"></script>
   <script src="js/chamados.js"></script>
   <script src="/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 </body>

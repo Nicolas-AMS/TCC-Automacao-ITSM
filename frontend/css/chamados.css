@@ -23,6 +23,27 @@
 }
 #tabela-chamados tbody tr:last-child td { border-bottom: 0; }
 #tabela-chamados tbody tr:hover { background: rgba(255, 148, 74, 0.08); }
+#tabela-chamados select,
+#tabela-chamados button {
+  min-height: 36px;
+  margin: 3px;
+  border: 1px solid rgba(52, 26, 54, 0.2);
+  border-radius: 6px;
+  padding: 6px 9px;
+  background: inherit;
+  color: var(--color-ink);
+  font: inherit;
+}
+#tabela-chamados button { cursor: pointer; }
+#tabela-chamados button:disabled { cursor: wait; opacity: 0.65; }
+#tabela-chamados .ticket-actions { min-width: 250px; }
+#tabela-chamados .ticket-feedback,
+#tabela-chamados .ticket-history {
+  margin: 8px 3px 0;
+  color: var(--color-ink);
+  font-size: 0.78rem;
+}
+#tabela-chamados .ticket-history { padding-left: 18px; }
 #tabela-chamados .ticket-empty {
   padding: 42px 16px;
   color: #766a78;
@@ -53,12 +74,12 @@
   font-size: 0.78rem;
 }
 .ticket-list-mark {
-  color: var(--color-primary-hover);
+  color: var(--color-primary-text-hover);
   font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.1em;
 }
 @media (max-width: 640px) {
-  #tabela-chamados { min-width: 650px; }
+  #tabela-chamados { min-width: 850px; }
   .ticket-list-heading { padding: 18px 16px 14px; }
 }

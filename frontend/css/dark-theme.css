@@ -1,0 +1,584 @@
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-background: #17141b;
+  --color-plum: #271e2c;
+  --color-ink: #f7f2f8;
+  --color-primary-text: #ff8190;
+  --color-primary-text-hover: #ff9aa5;
+  --color-success-text: #8ad4a0;
+}
+
+html[data-theme="dark"] body,
+html[data-theme="dark"] .home-hero,
+html[data-theme="dark"] .home-section,
+html[data-theme="dark"] .use-cases-section,
+html[data-theme="dark"] .process-section,
+html[data-theme="dark"] .auth-main,
+html[data-theme="dark"] .signup-main {
+  color: var(--color-ink);
+  background-color: var(--color-background);
+}
+
+html[data-theme="dark"] .experience-section,
+html[data-theme="dark"] .faq-section {
+  background: #211b25;
+}
+
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .auth-card,
+html[data-theme="dark"] .signup-card,
+html[data-theme="dark"] .request-card,
+html[data-theme="dark"] .diagnostic-panel,
+html[data-theme="dark"] .report-panel,
+html[data-theme="dark"] .report-card,
+html[data-theme="dark"] .ticket-list-panel,
+html[data-theme="dark"] .desk-card,
+html[data-theme="dark"] .account-settings-panel,
+html[data-theme="dark"] .contact-form,
+html[data-theme="dark"] .experience-window,
+html[data-theme="dark"] .feature-card,
+html[data-theme="dark"] .faq-accordion .accordion-item,
+html[data-theme="dark"] .legal-document-panel,
+html[data-theme="dark"] .dashboard-loading,
+html[data-theme="dark"] .dashboard-load-error {
+  color: var(--color-ink);
+  background: #241f29;
+  border-color: rgba(246, 244, 241, 0.16);
+}
+
+html[data-theme="dark"] .cards-resumo .card,
+html[data-theme="dark"] .workspace-shortcuts > a,
+html[data-theme="dark"] .experience-tabs,
+html[data-theme="dark"] .experience-ticket,
+html[data-theme="dark"] .faq-accordion .accordion-button {
+  color: var(--color-ink);
+  background-color: #241f29;
+  border-color: rgba(246, 244, 241, 0.16);
+}
+
+html[data-theme="dark"] .workspace-heading h1,
+html[data-theme="dark"] .workspace-heading h2,
+html[data-theme="dark"] .account-settings-heading h2,
+html[data-theme="dark"] .auth-card h1,
+html[data-theme="dark"] .signup-card h2,
+html[data-theme="dark"] .contact-form h1,
+html[data-theme="dark"] .feature-card h3,
+html[data-theme="dark"] .experience-copy h2,
+html[data-theme="dark"] .faq-intro h2,
+html[data-theme="dark"] .process-grid h3,
+html[data-theme="dark"] .use-cases-heading h2,
+html[data-theme="dark"] .report-panel-heading h2,
+html[data-theme="dark"] .legal-document-panel h1,
+html[data-theme="dark"] .ticket-list-heading h2 {
+  color: var(--color-ink);
+}
+
+html[data-theme="dark"] .workspace-heading p,
+html[data-theme="dark"] .account-settings-heading p,
+html[data-theme="dark"] .auth-description,
+html[data-theme="dark"] .signup-card .auth-description,
+html[data-theme="dark"] .signup-terms,
+html[data-theme="dark"] .account-settings-hint,
+html[data-theme="dark"] .account-settings-message,
+html[data-theme="dark"] .feature-card p,
+html[data-theme="dark"] .experience-copy > p,
+html[data-theme="dark"] .faq-intro > p,
+html[data-theme="dark"] .faq-accordion .accordion-body,
+html[data-theme="dark"] .report-panel-heading p,
+html[data-theme="dark"] .cards-resumo .card p,
+html[data-theme="dark"] .dashboard-loading,
+html[data-theme="dark"] .dashboard-load-error,
+html[data-theme="dark"] .workspace-shortcuts small,
+html[data-theme="dark"] .ticket-list-heading p,
+html[data-theme="dark"] .ticket-list-mark,
+html[data-theme="dark"] #tabela-chamados th,
+html[data-theme="dark"] #tabela-chamados .ticket-empty,
+html[data-theme="dark"] .contact-intro,
+html[data-theme="dark"] .contact-required,
+html[data-theme="dark"] .legal-document-panel p,
+html[data-theme="dark"] .settings-breadcrumb,
+html[data-theme="dark"] .settings-breadcrumb [aria-current="page"] {
+  color: #d4c9d7;
+}
+
+html[data-theme="dark"] .account-settings-message[data-state="success"] {
+  color: #8ad4a0;
+}
+
+html[data-theme="dark"] .account-settings-message[data-state="error"] {
+  color: #ff9aa5;
+}
+
+html[data-theme="dark"] .settings-breadcrumb a,
+html[data-theme="dark"] .legal-settings-links a,
+html[data-theme="dark"] .legal-document .settings-breadcrumb a {
+  color: #ff9aa5;
+}
+
+html[data-theme="dark"] input,
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] select {
+  color: var(--color-ink);
+  background-color: #302936;
+  border-color: #716477;
+}
+
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+  color: #c2b6c5;
+}
+
+html[data-theme="dark"] .account-settings-form input:disabled {
+  color: #d4c9d7;
+  background: #302936;
+}
+
+html[data-theme="dark"] .hardware-analysis-details {
+  color: var(--color-ink);
+  background-color: var(--color-surface-raised);
+  border-color: var(--color-border);
+}
+
+html[data-theme="dark"] .contact-form label,
+html[data-theme="dark"] .signup-card label,
+html[data-theme="dark"] .account-settings-discard {
+  color: #f7f2f8;
+}
+
+html[data-theme="dark"] .site-sidebar .sidebar-brand,
+html[data-theme="dark"] .site-footer {
+  color: #f7f2f8;
+}
+
+html[data-theme="dark"] .site-footer a {
+  color: #ffb778;
+}
+
+html[data-theme="dark"] .site-footer a:hover {
+  color: #fff;
+}
+
+html[data-theme="dark"] .table-responsive,
+html[data-theme="dark"] table,
+html[data-theme="dark"] th,
+html[data-theme="dark"] td {
+  color: var(--color-ink);
+  background-color: #241f29;
+  border-color: rgba(246, 244, 241, 0.16);
+}
+
+html[data-theme="dark"] #tabela-chamados thead {
+  background: #302936;
+}
+
+html[data-theme="dark"] .signup-intro {
+  color: var(--color-ink);
+}
+
+html[data-theme="dark"] .signup-lead,
+html[data-theme="dark"] .signup-benefits small,
+html[data-theme="dark"] .signup-help {
+  color: #d4c9d7;
+}
+
+html[data-theme="dark"] .signup-card .home-button,
+html[data-theme="dark"] .contact-submit {
+  color: #11061e;
+}
+
+html[data-theme="dark"] .sidebar-menu-toggle {
+  background: #211a25;
+}
+
+html[data-theme="dark"] .authenticated-search input {
+  color: #f7f2f8;
+  background: #302936;
+  border-color: #716477;
+}
+
+html[data-theme="dark"] .authenticated-search-submit {
+  color: #fff;
+  background: #4b3650;
+}
+
+html[data-theme="dark"] .authenticated-search-submit:hover {
+  background: #614766;
+}
+
+html[data-theme="dark"] .site-sidebar {
+  background: #211a25;
+}
+
+html[data-theme="dark"] .sidebar-profile-menu {
+  color: #f7f2f8;
+  background: #17131a;
+  border-color: rgba(246, 244, 241, 0.16);
+}
+
+html[data-theme="dark"] .site-sidebar :focus-visible {
+  outline-color: #fff;
+}
+
+html[data-theme="dark"] :focus-visible {
+  outline-color: #ffb778;
+}
+
+html[data-theme="dark"] {
+  --color-surface: #241f29;
+  --color-surface-raised: #302936;
+  --color-border: rgba(246, 244, 241, 0.18);
+  --color-muted: #d4c9d7;
+}
+
+html[data-theme="dark"] .site-navbar,
+html[data-theme="dark"] .site-sidebar,
+html[data-theme="dark"] .site-footer,
+html[data-theme="dark"] .benefit-strip,
+html[data-theme="dark"] .workflow-banner,
+html[data-theme="dark"] .closing-cta,
+html[data-theme="dark"] .request-aside,
+html[data-theme="dark"] .dashboard-help,
+html[data-theme="dark"] .demo-next-steps,
+html[data-theme="dark"] .experience-sticker {
+  color: var(--color-ink);
+}
+
+html[data-theme="dark"] .site-navbar .site-brand,
+html[data-theme="dark"] .site-navbar .site-brand:hover,
+html[data-theme="dark"] .site-navbar .site-nav-links .nav-link,
+html[data-theme="dark"] .site-navbar .site-icon-button,
+html[data-theme="dark"] .site-navbar .site-language,
+html[data-theme="dark"] .site-navbar .site-sign-in,
+html[data-theme="dark"] .site-navbar .dropdown-item,
+html[data-theme="dark"] .authenticated-profile-menu,
+html[data-theme="dark"] .authenticated-settings-link,
+html[data-theme="dark"] .authenticated-logout {
+  color: var(--color-ink);
+}
+
+html[data-theme="dark"] .site-navbar .dropdown-menu,
+html[data-theme="dark"] .authenticated-profile-menu,
+html[data-theme="dark"] .site-navbar .site-search .form-control,
+html[data-theme="dark"] .agent-pairing-instructions pre {
+  color: var(--color-ink);
+  background-color: var(--color-surface);
+  border-color: var(--color-border);
+}
+
+html[data-theme="dark"] .site-navbar .navbar-toggler {
+  border-color: rgba(247, 242, 248, 0.65);
+}
+
+html[data-theme="dark"] .site-navbar .navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+html[data-theme="dark"] .site-navbar .navbar-toggler:focus-visible {
+  outline: 3px solid #ffb778;
+  outline-offset: 3px;
+}
+
+html[data-theme="dark"] .authenticated-avatar {
+  color: #211319;
+  background-color: #ffb778;
+}
+
+html[data-theme="dark"] .sidebar-avatar,
+html[data-theme="dark"] .sidebar-profile-menu-avatar {
+  color: #211319;
+  background-color: #ffb778;
+}
+
+html[data-theme="dark"] .site-navbar .dropdown-item:hover,
+html[data-theme="dark"] .site-navbar .dropdown-item:focus,
+html[data-theme="dark"] .authenticated-logout:hover,
+html[data-theme="dark"] .authenticated-logout:focus-visible {
+  color: var(--color-ink);
+  background-color: var(--color-surface-raised);
+}
+
+html[data-theme="dark"] .site-navbar .site-sign-in,
+html[data-theme="dark"] .site-navbar .site-nav-links .nav-link:hover,
+html[data-theme="dark"] .site-navbar .site-nav-links .nav-link:focus-visible,
+html[data-theme="dark"] .site-navbar .site-nav-links .nav-link.active,
+html[data-theme="dark"] .authenticated-settings-link {
+  color: #ffb778;
+}
+
+html[data-theme="dark"] .home-button-primary,
+html[data-theme="dark"] .site-cta,
+html[data-theme="dark"] .contact-submit,
+html[data-theme="dark"] .signup-card .home-button {
+  color: #211319;
+}
+
+html[data-theme="dark"] .home-button-secondary {
+  color: #f7f2f8;
+  border-color: var(--color-border);
+  background: var(--color-surface);
+}
+
+html[data-theme="dark"] .home-button-secondary:hover,
+html[data-theme="dark"] .home-button-secondary:focus-visible {
+  color: #fff;
+  background: #403447;
+}
+
+html[data-theme="dark"] .hero-copy > p,
+html[data-theme="dark"] .hero-note,
+html[data-theme="dark"] .section-heading > p,
+html[data-theme="dark"] .feature-card p,
+html[data-theme="dark"] .experience-copy > p,
+html[data-theme="dark"] .process-grid p,
+html[data-theme="dark"] .faq-intro > p,
+html[data-theme="dark"] .faq-accordion .accordion-body,
+html[data-theme="dark"] .workspace-heading p,
+html[data-theme="dark"] .request-card-heading p,
+html[data-theme="dark"] .request-note p,
+html[data-theme="dark"] .diagnostic-panel-heading small,
+html[data-theme="dark"] .report-panel-heading p,
+html[data-theme="dark"] .auth-description,
+html[data-theme="dark"] .auth-switch,
+html[data-theme="dark"] .account-settings-heading p,
+html[data-theme="dark"] .account-settings-hint,
+html[data-theme="dark"] .account-settings-message,
+html[data-theme="dark"] .settings-breadcrumb,
+html[data-theme="dark"] .legal-document-panel p,
+html[data-theme="dark"] .cards-resumo .card p,
+html[data-theme="dark"] .workspace-shortcuts small,
+html[data-theme="dark"] .ticket-list-heading p,
+html[data-theme="dark"] .demo-metric > span,
+html[data-theme="dark"] .demo-metric small,
+html[data-theme="dark"] .desk-section-heading p,
+html[data-theme="dark"] .desk-form > p,
+html[data-theme="dark"] .desk-card > p,
+html[data-theme="dark"] .channel-card p,
+html[data-theme="dark"] .channel-status-list li b,
+html[data-theme="dark"] .ticket-reference,
+html[data-theme="dark"] .ticket-history-row ul,
+html[data-theme="dark"] .section-footnote,
+html[data-theme="dark"] .knowledge-search small,
+html[data-theme="dark"] .knowledge-card p,
+html[data-theme="dark"] .knowledge-card ul,
+html[data-theme="dark"] .rule-item small,
+html[data-theme="dark"] .integration-status p,
+html[data-theme="dark"] .integration-status ul,
+html[data-theme="dark"] .integration-status .inline-feedback,
+html[data-theme="dark"] .sla-heading p,
+html[data-theme="dark"] .sla-table td,
+html[data-theme="dark"] .trend-example figcaption span,
+html[data-theme="dark"] .trend-bars small,
+html[data-theme="dark"] .sample-metric-note span,
+html[data-theme="dark"] .catalog-item p,
+html[data-theme="dark"] .change-workflow li,
+html[data-theme="dark"] .change-workflow > p,
+html[data-theme="dark"] .change-entry span,
+html[data-theme="dark"] .signup-lead,
+html[data-theme="dark"] .signup-benefits small,
+html[data-theme="dark"] .signup-help,
+html[data-theme="dark"] .signup-terms,
+html[data-theme="dark"] .contact-intro,
+html[data-theme="dark"] .contact-required {
+  color: var(--color-muted);
+}
+
+html[data-theme="dark"] .hero-dashboard,
+html[data-theme="dark"] .floating-assistant,
+html[data-theme="dark"] .mock-mini-cards > div,
+html[data-theme="dark"] .feature-card,
+html[data-theme="dark"] .experience-window,
+html[data-theme="dark"] .experience-tabs,
+html[data-theme="dark"] .experience-ticket,
+html[data-theme="dark"] .request-note,
+html[data-theme="dark"] .chat,
+html[data-theme="dark"] .chat .ia,
+html[data-theme="dark"] .chat .usuario,
+html[data-theme="dark"] .auth-card,
+html[data-theme="dark"] .signup-card,
+html[data-theme="dark"] .contact-form,
+html[data-theme="dark"] .account-settings-panel,
+html[data-theme="dark"] .legal-document-panel,
+html[data-theme="dark"] .cards-resumo .card,
+html[data-theme="dark"] .workspace-shortcuts > a,
+html[data-theme="dark"] .ticket-list-panel,
+html[data-theme="dark"] .demo-metric,
+html[data-theme="dark"] .desk-card,
+html[data-theme="dark"] .change-entry,
+html[data-theme="dark"] .knowledge-empty,
+html[data-theme="dark"] .queue-card,
+html[data-theme="dark"] .sla-card {
+  color: var(--color-ink);
+  background-color: var(--color-surface);
+  border-color: var(--color-border);
+}
+
+html[data-theme="dark"] .mock-window-bar,
+html[data-theme="dark"] .mock-searchbar,
+html[data-theme="dark"] .mock-ticket,
+html[data-theme="dark"] .triage-preview,
+html[data-theme="dark"] .demo-ticket-table th,
+html[data-theme="dark"] .sla-table th,
+html[data-theme="dark"] .ticket-history-row td,
+html[data-theme="dark"] .change-workflow li span {
+  color: var(--color-muted);
+  background-color: var(--color-surface-raised);
+  border-color: var(--color-border);
+}
+
+html[data-theme="dark"] .mock-welcome small,
+html[data-theme="dark"] .mock-ticket small,
+html[data-theme="dark"] .mock-mini-cards small,
+html[data-theme="dark"] .experience-ticket small,
+html[data-theme="dark"] .window-menu,
+html[data-theme="dark"] .progress-caption,
+html[data-theme="dark"] .feature-number,
+html[data-theme="dark"] .ticket-list-mark {
+  color: var(--color-muted);
+}
+
+html[data-theme="dark"] .mock-avatar,
+html[data-theme="dark"] .feature-icon-coral,
+html[data-theme="dark"] .feature-icon-orange,
+html[data-theme="dark"] .feature-icon-plum,
+html[data-theme="dark"] .symbol-coral,
+html[data-theme="dark"] .symbol-orange,
+html[data-theme="dark"] .symbol-green,
+html[data-theme="dark"] .request-step,
+html[data-theme="dark"] .shortcut-icon,
+html[data-theme="dark"] .desk-card-icon {
+  color: #fff;
+  background-color: #49384d;
+}
+
+html[data-theme="dark"] .mock-ticket,
+html[data-theme="dark"] .experience-tabs,
+html[data-theme="dark"] .experience-ticket,
+html[data-theme="dark"] .demo-ticket-table th,
+html[data-theme="dark"] .demo-ticket-table td,
+html[data-theme="dark"] .sla-table th,
+html[data-theme="dark"] .sla-table td,
+html[data-theme="dark"] .channel-status-list li,
+html[data-theme="dark"] .ticket-history-row td,
+html[data-theme="dark"] .change-workflow > p,
+html[data-theme="dark"] .sample-metric-note,
+html[data-theme="dark"] .trend-example {
+  border-color: var(--color-border);
+}
+
+html[data-theme="dark"] .demo-notice {
+  color: #f7e8d5;
+  background: #34291e;
+  border-color: #76562f;
+}
+
+html[data-theme="dark"] .demo-tag,
+html[data-theme="dark"] .ticket-status-badge {
+  color: #ffe0ad;
+  background: #49391f;
+}
+
+html[data-theme="dark"] .ticket-status-badge[data-status="Resolvido"] {
+  color: #b6efc5;
+  background: #203d2c;
+}
+
+html[data-theme="dark"] .ticket-status-badge[data-status="Em andamento"] {
+  color: #c3e1ff;
+  background: #23384d;
+}
+
+html[data-theme="dark"] .channel-status-list li b.status-ready,
+html[data-theme="dark"] .demo-feedback,
+html[data-theme="dark"] .contact-status[data-type="success"],
+html[data-theme="dark"] .signup-message[data-type="success"] {
+  color: #8ad4a0;
+}
+
+html[data-theme="dark"] .dashboard-load-error {
+  color: #ffb2b7;
+  background: #3a2028;
+  border-color: #87434d;
+}
+
+html[data-theme="dark"] .dashboard-retry {
+  color: #ffb2b7;
+  background: #241f29;
+}
+
+html[data-theme="dark"] .dashboard-help .home-button-secondary {
+  color: #f7f2f8;
+  border-color: var(--color-border);
+}
+
+html[data-theme="dark"] .dashboard-help .home-button-secondary:hover,
+html[data-theme="dark"] .dashboard-help .home-button-secondary:focus-visible {
+  color: #211319;
+  background: #f7f2f8;
+}
+
+html[data-theme="dark"] .request-card input,
+html[data-theme="dark"] .request-card textarea,
+html[data-theme="dark"] .auth-card input,
+html[data-theme="dark"] .signup-card input,
+html[data-theme="dark"] .contact-form input,
+html[data-theme="dark"] .contact-form select,
+html[data-theme="dark"] .contact-form textarea,
+html[data-theme="dark"] .desk-field input,
+html[data-theme="dark"] .desk-field select,
+html[data-theme="dark"] .desk-field textarea,
+html[data-theme="dark"] .account-settings-form input,
+html[data-theme="dark"] .diagnostic-form input,
+html[data-theme="dark"] #tabela-chamados select,
+html[data-theme="dark"] #tabela-chamados button {
+  color: var(--color-ink);
+  background-color: var(--color-surface-raised);
+  border-color: #716477;
+}
+
+html[data-theme="dark"] .account-settings-form input:disabled {
+  color: var(--color-muted);
+  background-color: #28232d;
+}
+
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+  color: #c2b6c5;
+  opacity: 1;
+}
+
+html[data-theme="dark"] .account-settings-message[data-state="success"] {
+  color: #8ad4a0;
+}
+
+html[data-theme="dark"] .account-settings-message[data-state="error"],
+html[data-theme="dark"] .contact-status[data-type="error"],
+html[data-theme="dark"] .erro {
+  color: #ff9aa5;
+}
+
+html[data-theme="dark"] .legal-document-status {
+  color: var(--color-ink) !important;
+  background: #34291e;
+}
+
+html[data-theme="dark"] .home-section,
+html[data-theme="dark"] .process-section,
+html[data-theme="dark"] .use-cases-section,
+html[data-theme="dark"] .experience-section,
+html[data-theme="dark"] .faq-section {
+  color: var(--color-ink);
+  background-color: var(--color-background);
+}
+
+html[data-theme="dark"] .use-case-card {
+  color: #fff;
+}
+
+html[data-theme="dark"] .use-case-card.case-devices,
+html[data-theme="dark"] .use-case-card.case-devices:hover {
+  color: #211319;
+}
+
+html[data-theme="dark"] .contact-resources {
+  color: var(--color-ink);
+}

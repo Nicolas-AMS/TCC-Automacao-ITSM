@@ -1,5 +1,5 @@
 // Wrapper simples para chamadas a API do backend
-const API_BASE_URL = 'http://localhost:3000/api';
+const API_BASE_URL = '/api';
 
 const api = {
   async _fetch(path, options = {}) {
@@ -28,5 +28,8 @@ const api = {
   },
   post(path, body) {
     return this._fetch(path, { method: 'POST', body: JSON.stringify(body) });
+  },
+  patch(path, body) {
+    return this._fetch(path, { method: 'PATCH', body: JSON.stringify(body) });
   },
 };
