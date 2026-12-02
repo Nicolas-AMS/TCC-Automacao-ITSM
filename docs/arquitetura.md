@@ -4,9 +4,11 @@
 Usuário → Frontend (HTML/CSS/JS) → Backend (Node.js/Express)
                                         ├── IA (diagnóstico)
                                         ├── MySQL (persistência)
-                                        └── Agente Python (coleta técnica)
+                                        └── Fila de coleta de hardware
+                                                 ↓ agente autenticado
+                                      Agente Python no computador do usuário
                                                  ↓
-                                    Diagnóstico → Relatório → API ITSM → Ticket criado
+                                    Análise técnica → Relatório → API ITSM
 ```
 
 ## Camadas do backend
@@ -15,6 +17,14 @@ Usuário → Frontend (HTML/CSS/JS) → Backend (Node.js/Express)
 - **services/** — contêm a lógica de negócio (IA, diagnóstico, integração ITSM).
 - **middleware/** — autenticação (JWT) e tratamento de erros.
 - **database/** — conexão MySQL e scripts SQL (schema e seed).
+
+## Coleta automática de hardware
+Ao criar um chamado, o backend registra uma coleta pendente associada ao ID
+interno do chamado e ao usuário. Um agente Windows pareado consulta a fila com
+uma credencial de dispositivo, coleta CPU, RAM, disco, rede, sistema e
+processos e envia o resultado. O backend valida o vínculo do agente e associa
+os dados ao chamado da fila, sem aceitar um ID de chamado indicado pelo
+agente. A interface mostra o estado da coleta e a análise inicial de uso.
 
 ## Módulo de IA (`ia/`)
 Fica separado do backend para isolar prompts, regras e base de conhecimento
